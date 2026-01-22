@@ -5,8 +5,7 @@
 }
 body{
     background-color: hsl(212, 45%, 89%);
-    min-height: 100vh;
-    display: flex;
+    min-height: 90vh;
     align-items: center;
     font-size: 15px;
 
@@ -21,6 +20,7 @@ body{
     border-radius: 18px;
     text-align: center;
     margin: 0 1rem;
+    margin-top: 20px;
 }
 .card img{
     width: 100%;
@@ -35,4 +35,18 @@ body{
 }
 .texts p{
     color: hsl(216, 15%, 48%);
+}
+.attribution{
+    margin-top: 20px;
+    font-size: 16px;
+    color: hsl(220, 14%, 75%);
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+}
+.attribution a{
+    color: hsl(228, 45%, 44%);
+    text-decoration: none;
+    
 }
